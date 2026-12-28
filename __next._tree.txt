@@ -1,0 +1,6 @@
+:HL["/portfolio-website-pages/_next/static/chunks/0628yidrl18wm.css","style"]
+:HL["/portfolio-website-pages/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-website-pages/_next/static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-website-pages/_next/static/chunks/1zxjqhem7b_vb.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"DqG5uR4Ps-K1BMdQu8_ve","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
